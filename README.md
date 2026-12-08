@@ -1,5 +1,7 @@
 # 🎬 Netflix 1990s Movie EDA
 
+**English** · [Deutsch](README.de.md)
+
 This project explores **Netflix movies released between 1990 and 1999**.  
 The goal is to practice real data-analysis skills by cleaning, filtering, and analyzing movie data to answer two key questions:
 
@@ -78,3 +80,4 @@ This project is part of my data-science learning journey.
 ```bash
 git clone https://github.com/Maxi3010/netflix-1990s-movie-eda.git
 cd netflix-1990s-movie-eda
+```
